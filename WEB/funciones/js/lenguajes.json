@@ -1,0 +1,51 @@
+[
+    {
+        "name": "C#",
+        "icon": "../funciones/imagenes/iconos/c_char.png"
+    },
+    {
+        "name": "HTML5",
+        "icon": "../funciones/imagenes/iconos/html5.png"
+    },
+    {
+        "name": "CSS3",
+        "icon": "../funciones/imagenes/iconos/css3.png"
+    },
+    {
+        "name": "JavaScript",
+        "icon": "../funciones/imagenes/iconos/js.png"
+    },
+    {
+        "name": "Java",
+        "icon": "../funciones/imagenes/iconos/java.png"
+    },
+    {
+        "name": "Kotlin",
+        "icon": "../funciones/imagenes/iconos/kotlin.png"
+    },
+    {
+        "name": "PHP",
+        "icon": "../funciones/imagenes/iconos/php.png"
+    },
+    {
+        "name": "Python",
+        "icon": "../funciones/imagenes/iconos/python.png"
+    },
+    {
+        "name": "C",
+        "icon": "../funciones/imagenes/iconos/c.png"
+    },
+    {
+        "name": "C++",
+        "icon": "../funciones/imagenes/iconos/c_mas.png"
+    },
+    {
+        "name": "SQL",
+        "icon": "../funciones/imagenes/iconos/sql.png"
+    },
+    {
+        "name": "GitHub",
+        "icon": "https://img.icons8.com/glyph-neue/48/ffffff/github.png"
+    }
+  
+]

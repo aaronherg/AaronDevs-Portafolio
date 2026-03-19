@@ -1,0 +1,315 @@
+[
+  
+  {
+    "nombre": "Hola Mundo C",
+    "descripcion": "Aprende hacer tu primer programa en C facil y rapido.",
+    "imagen": "C/holamundo_c",
+    "category": "C",
+    "links": {
+      "ver": "https://mega.nz/folder/NcszyQaK#hYdGjAHfJ_EHydzfwIDnKQ",
+      "codigo": "https://mega.nz/file/pEEjXAoS#2zrPAJRIBYmoThY9ByrEOCGssHBPEcVKx5bFO-rCG9A"
+    }
+  },
+  {
+    "nombre": "Numeros Pares o Impares",
+    "descripcion": "Aqui observaras la logica para determinar numeros pares o impares.",
+    "imagen": "C/pares_impares",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/8VECDBrA#KV2shMmodsDiegJRXQyeug",
+      "codigo": "https://mega.nz/file/RREClJDL#EfR8QPslFKU4TrzJ_5lHcaq4svo1-s5reUZ2hV9GJNU"
+    }
+  },
+  {
+    "nombre": "Libreria String.h",
+    "descripcion": "Aqui aprenderas algunas de las funciones mas importante de string: Strcmp, Strcpy, Strcat, Strlen.",
+    "imagen": "C/string_h",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/BQ9BRIJZ#Vq8UQr_KFzdbtDh4SWXr2w",
+      "codigo": "https://mega.nz/file/wUMAybCS#63RytTW0Pedgs3hEnbuVcg_48cGg8NOLtriKu2No1Zk"
+    }
+  },
+  {
+    "nombre": "Funcion Gotoxy",
+    "descripcion": "Esta funcion permite la posibilidad de manejar el cursor de la consola, permitiendo hacer diseño en la misma.",
+    "imagen": "C/gotoxy",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/JBchxSBL#fr4-iSYyUF1foAMRatwmiw",
+      "codigo": "https://mega.nz/file/RQ9FybqJ#joBbT7_csJ3gTFovrwWffebUBDRJzyyiqm860eIrvCY"
+    }
+  },
+  {
+    "nombre": "Funcion Color",
+    "descripcion": "Con esta funcion podras asignarle colores a las impreciones en tu programa.",
+    "imagen": "C/color",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/file/wANUQarb#TbV5sTcLxU39bQzUdqPZbJiI9CIwEIi8ewnJgWsmHWQ",
+      "codigo": "https://mega.nz/file/wANUQarb#TbV5sTcLxU39bQzUdqPZbJiI9CIwEIi8ewnJgWsmHWQ"
+    }
+  },
+  {
+    "nombre": "Funcion Ventana",
+    "descripcion": "Esta funcion permite pasarle dos parametro a tu ventada que corresponde al tamaño en que se ejecutara la ventana en su momento.",
+    "imagen": "C/tamano",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/IRsgkBgD#sf8hLUuYKtbjsc_Gq7lUww",
+      "codigo": "https://mega.nz/file/wBtCRCQK#xhUhtF_FwJrRfQI6p8NkdQ7UTNGjfI1RWLr3y76mBrs"
+    }
+  },
+   {
+    "nombre": "Proyecto: Cajero Automatico",
+    "descripcion": "Este es un proyecto que emula un cajero automatico avanzado con una orientacion en consola.",
+    "imagen": "C/cajero",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/lVsxBIIA#omQx8lbAgTyw_uU66d1ubA",
+      "codigo": "https://mega.nz/file/JRkykQ6A#lkuhwU7fpglv1x4YaRU7gxrQFbi0IYi0r-3DHMHCHqc"
+    }
+  },
+  {
+    "nombre": "Proyecto: Temporizador",
+    "descripcion": "Este proyecto muestra el funcionamiento de un temporizador, pidiendo la hora, minutos y segundos.",
+    "imagen": "C/temporizador",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/oIMW2DiJ#mFI1jR36EQI6ytkV9ch98A",
+      "codigo": "https://mega.nz/file/FA8HARwa#dZ80SQoRIvLF3PqIHBls-wz8mZE9B_VAxQu1ma150VY"
+    }
+  },
+  {
+    "nombre": "Proyecto: Sistema de Parqueo",
+    "descripcion": "Este es un proyecto que deja mucho que enseñar poniendo en practica tus conocimientos como diseñador y gran programador.",
+    "imagen": "C/parqueo",
+    "category": "C",
+    "links": {
+       "ver": "https://mega.nz/file/tIk3RCbR#FKt6SlLdNk3agwVy6CFu2PtdqZ1alhww0_tZyzru5Z0",
+      "codigo": "https://mega.nz/file/tIk3RCbR#FKt6SlLdNk3agwVy6CFu2PtdqZ1alhww0_tZyzru5Z0"
+    }
+  },
+  {
+    "nombre": "Proyecto: Juego del Ahorcado",
+    "descripcion": "Observalo y disfruta de algunas muertes consecutivas xD",
+    "imagen": "C/j_ahorcado",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/ZU1ElIjJ#93zDM8c1swNi0duIXNQ3Pg",
+      "codigo": "https://mega.nz/file/pNdGlZCZ#DnOkq2Wz5xwMvPcrmE0JlMj3W3lkcOlg5QGybLyGwDM"
+    }
+  },
+  {
+    "nombre": "Determinar Codigo ASCII",
+    "descripcion": "Este programa te detecta el codigo ASCII de la tecla pulsada y a su vez si le introduces un valor numerico te imprime el caracter ASCII.",
+    "imagen": "C/ascii",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/gJ8TxTAR#PCkMcY5jhGRJoMQEwO0Dpg",
+      "codigo": "https://mega.nz/file/4IMDDZJA#WJxAd6EiSSI5wa25WheLvnF-ZIhgjp0sl2M_G6g7zpQ"
+    }
+  },
+  {
+    "nombre": "Proyecto: Juego del Dinosaurio",
+    "descripcion": "Aqui te muestro el juego del dinosarios de google, pero plasmado en el entorno de c.",
+    "imagen": "C/dinosaurio",
+    "category": "C",
+    "links": {
+     "ver": "../HTML/aviso",
+      "codigo": "../HTML/aviso"
+    }
+  },
+  {
+    "nombre": "Proyecto: Juego del Bingo",
+    "descripcion": "Este es un juego plasmado en el lenguaje C, donde su objetivo es reunir las 5 filas, culumas o diagonal para gritar bingo.",
+    "imagen": "C/bingo",
+    "category": "mern",
+    "links": {
+     "ver": "https://mega.nz/folder/pBt0EQJA#Tpu8rc2AYKE3ctyJtjKOnQ",
+      "codigo": "https://mega.nz/file/YEdmhArY#DXTOGr0V6HsKh5Hg9Vuq9vMZvS4S-O5snEIsD-E9CbQ"
+    }
+  },
+  {
+    "nombre": "Ordena Alfabeticamente A-Z",
+    "descripcion": "Este es un programa que segun la cantidad de palabras ingresadas estas se te ordena alfabeticamente desde A-Z.",
+    "imagen": "C/ordenamiento",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/sAshXILQ#Sdn91gPUIYm_evZZVQWcTA",
+      "codigo": "https://mega.nz/file/FYEAkbyJ#C9XiqFQ08wr-Pz3lq25j0wOXDwQrnl3ucQzn_cqtyJg"
+    }
+  },
+  {
+    "nombre": "Contar Cantidad de Palabras",
+    "descripcion": "Se muestra un programa donde le introducen ciertas palabras y debe de decir cuantas palabras fueron ingresadas",
+    "imagen": "C/palabras",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/file/ZEEAEaIb#sUsghuvjtQi77e1R_b2d3QddjMwZHvWU5y6eRdsX-qc",
+      "codigo": "https://mega.nz/file/ZEEAEaIb#sUsghuvjtQi77e1R_b2d3QddjMwZHvWU5y6eRdsX-qc"
+    }
+  },
+  {
+    "nombre": "Proyecto: Sistema Venta Basico",
+    "descripcion": "En este espacio se observa un sistema de facturas, acomodado segun las compras.",
+    "imagen": "C/factura",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/JJVhUSCJ#VZXL1A7LY11XGEFOMSFSUA",
+      "codigo": "https://mega.nz/file/pYEhmQCQ#Vn3BqoHefRDQKrU5FI8tXpY3MI_mhb6_u0QOcoXSpp0"
+    }
+  },
+   {
+    "nombre": "Arreglos",
+    "descripcion": "Aqui se muestra los 3 obetivos principales de los arreglo a la hora de saber su uso basico los cuales son: Ingresar, Mostrar y Eliminar",
+    "imagen": "C/arreglos",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/JJ0S2Jxb#AAUVnhURAV-YKylXYV1d8g",
+      "codigo": "https://mega.nz/file/0N0S1J5R#7D-YVB8gvp8Ftp87tJcBV2w_vjjA6JfVtbi8HycxFhU"
+    }
+  },
+     {
+    "nombre": "Inicio de Sesion",
+    "descripcion": "Te muestro un centro de inicio de sesion usando estructuras y otras funciones adicionales",
+    "imagen": "C/login",
+    "category": "C",
+    "links": {
+     "ver": "https://mega.nz/folder/EUl0FaiR#zcwL6pOVdejh9TFwIR6kiQ",
+      "codigo": "https://mega.nz/file/pEMGCI6a#z_JyjKNXTWcV9HWHAsYVj9ZJG5A9X3cYQKHXs0SNZWw"
+    }
+  },
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+  {
+    "nombre": "Hola Mundo C++",
+    "descripcion": "Aqui te muestro la sintaxis del primer programa hecho en C++",
+    "imagen": "C++/holamundo_c++",
+    "category": "Cplus",
+    "links": {
+     "ver": "../HTML/aviso",
+      "codigo": "../HTML/aviso"
+    }
+  },
+  {
+    "nombre": "Proyecto: Sistema UCNE",
+    "descripcion": "Aqui te muestro la pagina web de la UCNE pero llevado al lenguaje C++",
+    "imagen": "C++/sisucne",
+    "category": "Cplus",
+    "links": {
+      "ver": "../HTML/aviso",
+      "codigo": "../HTML/aviso"
+    }
+  },
+  
+  {
+    "nombre": "Funcion lenggth",
+    "descripcion": "Es una funcion que te permite conocer la cantidad de caracteres que tiene una caderna.",
+    "imagen": "C++/length",
+    "category": "Cplus",
+    "links": {
+      "ver": "../HTML/aviso",
+      "codigo": "../HTML/aviso"
+    }
+  },
+  
+  
+  
+  
+  
+  
+  
+          {
+    "nombre": "Venta Rapida (SEVENFA POS)",
+    "descripcion": "Un sistema hecho en C# & SQL que permite hacer ventas rapidas y gestionar usuarios, ventas, clientes, control de inventario, etc.",
+    "imagen": "C_char/sisventas",
+    "category": "C_char",
+    "links": {
+      "ver": "../HTML/aviso",
+      "codigo": "../HTML/aviso"
+    }
+  },
+  
+  
+  
+  
+  
+  
+  
+  
+    {
+    "nombre": "Juego Buscaminas",
+    "descripcion": "Aqui presento el juego del buscaminas en python con la finalidad de estudiar la libreria tkinter",
+    "imagen": "Python/buscaminas",
+    "category": "Python",
+    "links": {
+      "ver": "https://mega.nz/folder/pVlmmIiJ#UjXOU01swow_ZQ9I4e8JxQ",
+      "codigo": "https://mega.nz/file/VcMFgBja#5lz5xIODxZ2vD3JoWOeJ-WpVMlOS72EU7kytzYktJVQ"
+    }
+  },
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+        {
+    "nombre": "Robotik",
+    "descripcion": "Es una Aplicacion que permite responder mensajes de Whatsapp automaticamente.",
+    "imagen": "Java/robotik",
+    "category": "Java",
+    "links": {
+      "ver": "../HTML/aviso",
+      "codigo": "../HTML/aviso"
+    }
+  },
+  
+  
+  
+  
+  
+  
+  
+  
+  
+          {
+    "nombre": "Login",
+    "descripcion": "Este es una web login con un estilo basico. Utilizando HTML, CSS y JavaScript",
+    "imagen": "HTML/login",
+    "category": "HTML",
+    "links": {
+      "ver": "https://mega.nz/folder/JUVR1J5B#HetDGcExzs4bcxfZYN16rA",
+      "codigo": "https://mega.nz/file/QRlg3S4I#bShpgLAYJd9EWvwCqvejus6AK27iNAkMQGNQXNu0zSo"
+    }
+  },
+  
+            {
+    "nombre": "Busqueda Dinamica",
+    "descripcion": "Este es una web que emula un buscador de articulos de una tienda de venta. Utilizando HTML, CSS y JavaScript",
+    "imagen": "HTML/busquedadina",
+    "category": "HTML",
+    "links": {
+      "ver": "https://mega.nz/folder/kRlnlBCB#Bkctb5_qZ88-gTZZdxCPyg",
+      "codigo": "https://mega.nz/file/8F9lUaZC#y7fj55-5KcjvLxzCI5mQMeAU-MrrMCAKCwNOMZ_Ttik"
+    }
+  }
+  
+  
+  
+
+  
+]

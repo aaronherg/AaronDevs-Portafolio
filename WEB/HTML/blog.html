@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="stylesheet" href="../funciones/css/estilo_blog.css">
+  
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Favicon -->
+      <link id='favicon' rel="shortcut icon" href="../funciones/imagenes/logos/logotipo.png" type="image/x-png">
+    <title>Blog</title>
+</head>
+<body oncontextmenu="return false">
+
+<!-- navbar starts -->
+<header>
+  <div class="logo-container" style="display: flex; align-items: center; justify-content: center;">
+  <a href="/" class="logo" style="display: flex; align-items: center;">
+    <img src="../funciones/imagenes/logos/sitio-web.png" alt="Aaron Developer" style="margin-right: 10px;" />
+    <span style="font-size: 16px; font-weight: bold;">Aaron Developer</span>
+  </a>
+</div>
+
+        <div id="menu" class="fas fa-bars"></div>
+        <nav class="navbar">
+            <ul>
+           <li><a href="/">Inicio</a></li>
+            <li><a href="/#sobremi">Sobre mi</a></li>
+            <li><a href="../PHP/tienda.php" id="tienda">Tienda</a></li>
+            <li><a href="/#herramientas">Herramientas</a></li>
+            <li><a href="/#educacion">Educacion</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="/#experiencia">Experiencia</a></li>
+            <li><a href="/#contacto">Contactos</a></li>
+            </ul>
+        </nav>
+</header>
+<!-- navbar ends -->
+
+<!-- Blog section start -->
+<section class="page_404">
+  <div class="container">
+    <div class="blog-header">
+    <div class="blog-buttons">
+      <button class="blog-button" data-target="implementacion">Implementación</button>
+      <button class="blog-button" data-target="planificacion">Planificación</button>
+      <button class="blog-button" data-target="gantt">Diagrama de Gantt</button>
+      <button class="blog-button" data-target="formacion">Formación</button>
+      <button class="blog-button" data-target="implantacion">Implantación y Pruebas</button>
+      <button class="blog-button" data-target="nivel">Servicios</button>
+      <button class="blog-button" data-target="aceptacion">Aceptación del Sistema</button>
+    </div>
+    <div class="blog-content">
+      <div id="implementacion" class="blog-section">
+        <h2>Implementación</h2>
+        <p>
+          El paso a producción del sistema en el entorno en que va a operar requerirá una cuidada planificación de sus actividades. En los casos en que el sistema sustituya a otro de similar funcionalidad, nos encontraremos con un tipo de escenarios determinado (será por ejemplo necesario realizar una migración de los datos). En los casos en que el sistema que se desea implantar añada prestaciones o funcionalidad a un sistema ya implantado, o sea, uno totalmente nuevo, la incidencia de determinadas actividades será distinta.
+        </p>
+
+      </div>
+      <div id="planificacion" class="blog-section">
+        <h2>Planificación</h2>
+        <p>
+        El calendario de la implantación deberá realizarse atendiendo a las distintas fases implicadas. Para su representación y seguimiento, pueden usarse el mismo tipo de herramientas usadas en la planificación del desarrollo:
+      </p>
+      <ul>
+        <li>La implantación requiere una cuidadosa planificación de actividades para pasar el sistema desarrollado a producción.</li>
+        <li>Si el nuevo sistema sustituye a otro existente, habrá que planificar una migración de datos.</li>
+        <li>Si el nuevo sistema amplía uno existente, la incidencia de actividades será distinta.</li>
+        <li>Hay que implicar a los usuarios en las pruebas e informarles de sus nuevas responsabilidades.</li>
+        <li>Hay que acordar el nivel de servicio del sistema y verificar que se cumple.</li>
+        <li>Si el sistema se integra en otro existente, hay que asegurarse de que no afecta su funcionamiento.</li>
+      </ul>
+
+      </div>
+      <div id="gantt" class="blog-section">
+        <h2>Diagrama de Gantt</h2>
+        <p>
+          Permite representar y hacer seguimiento del calendario de implantación. Es útil contar con herramientas colaborativas para registrar incidencias durante la implantación.
+        </p>
+      </div>
+      <div id="formacion" class="blog-section">
+        <h2>Formación</h2>
+        <p>
+          La formación en sí misma no suele formar parte de las metodologías relacionadas con proyectos de sistemas de información. Lo que es importante en esta fase es determinar los distintos perfiles de usuario que van a necesitar ser formados sobre el sistema que estamos implantando y adaptar la misma a esos perfiles. El formato y tipo de formación (presencial, no presencial, etc.) también puede venir determinado por esos perfiles de usuario, como puede ser el caso de trabajadores que ejerzan su actividad fuera de las instalaciones de la empresa u otras organizaciones que deban usar el sistema implantado.
+        </p>
+        <ul>
+          <li>Hay que determinar los perfiles de usuarios a formar en el nuevo sistema.</li>
+          <li>El contenido se basará en el estudio de casos de uso realizado previamente.</li>
+          <li>El formato de la formación se adaptará a los distintos perfiles de usuario.</li>
+        </ul>
+      </div>
+      <div id="implantacion" class="blog-section">
+        <h2>Implantación y Pruebas</h2>
+        <p>
+          Verificar que los recursos necesarios están disponibles. Puede ser necesario cargar datos iniciales y probar con casos reales. Ejecutar pruebas en el entorno de producción. Una vez revisados los resultados y contrastados con los requisitos, habrá que decidir si hay incidencias que solventar y qué equipo o subsistema es el responsable. Posteriormente, y según la gravedad de las desviaciones o incidencias registradas, decidiremos si volvemos a ejecutar el plan de pruebas completa o parcialmente.
+        </p>
+      </div>
+
+      <div id="nivel" class="blog-section">
+        <h2>Servicios</h2>
+        <p>
+          Según los resultados obtenidos en las pruebas de implantación, y los requisitos del sistema, estaremos en condiciones de fijar un nivel de servicio de cada subsistema. El acuerdo de nivel de servicio deberá contemplar:
+        </p>
+        <ul>
+          <li>Identificación de los servicios en los que va a haber acuerdo. De qué tipo de servicios estamos hablando:</li>
+          <ul>
+            <li>Soporte en línea: tiempo de respuesta, disponibilidad.</li>
+            <li>Comunicaciones.</li>
+            <li>Seguridad.</li>
+            <li>Gestión de recursos: capacidad, horas de servicio para el usuario.</li>
+          </ul>
+          <li>Propiedades de cada servicio. Unidades en las que se mida la prestación del servicio.</li>
+          <li>Estimación de los recursos empleados en prestar el acuerdo de nivel de servicio según los compromisos acordados.</li>
+        </ul>
+      </div>
+
+      <div id="aceptacion" class="blog-section">
+        <h2>Aceptación del Sistema</h2>
+        <p>
+          Por último, la aceptación del sistema. Esta actividad consiste en presentar a los responsables o a dirección toda la documentación relativa a la implantación del sistema, incluyendo los resultados de las pruebas y el acuerdo de nivel de servicio, para su aprobación.
+        </p>
+      </div>
+
+    
+    </div>
+          <div class="backbtn">
+            <a href="/" class="btn">
+                <i class="fas fa-arrow-left"></i>
+                <span>Regresar al Inicio</span>
+          </a>
+          </div>
+
+          </div>
+        </div>
+</section>
+<!-- Blog section end -->
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+  const buttons = document.querySelectorAll(".blog-button");
+
+  buttons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      const targetId = this.getAttribute("data-target");
+      const targetSection = document.getElementById(targetId);
+
+      if (targetSection) {
+        targetSection.scrollIntoView({ behavior: "smooth" });
+      }
+    });
+  });
+});
+
+</script>
+
+
+
+<!-- footer section starts -->
+<section class="footer">
+
+  <div class="box-container">
+
+      <div class="box">
+          <h3>Informacion</h3>
+          <p>Gracias por visitar mi sitio web, trabajamos de forma virtual 24/7. Conéctate conmigo a través de las redes sociales. <br/> <br/> Facilidad 🚀. Usa el Chat y habla conmigo!</p>
+      </div>
+
+      <div class="box">
+          <h3>Acceso Rapido</h3>
+          <a href="/#inicio"><i class="fas fa-chevron-circle-right"></i> Inicio</a>
+          <a href="/#sobremi"><i class="fas fa-chevron-circle-right"></i> Sobre Mi</a>
+          <a href="../PHP/tienda.php"><i class="fas fa-chevron-circle-right"></i>Tienda</a> 
+          <a href="/#herramientas"><i class="fas fa-chevron-circle-right"></i> Herramientas</a>
+          <a href="/#educacion"><i class="fas fa-chevron-circle-right"></i> Educacion</a>
+          <a href="/#proyectos"><i class="fas fa-chevron-circle-right"></i> Proyectos</a>
+          <a href="/#experiencia"><i class="fas fa-chevron-circle-right"></i> Experiencia</a>
+      </div>
+
+      <div class="box">
+          <h3>Contactos</h3>
+          <p> <i class="fas fa-phone"></i>+1 809 - 613 - 5721</p>
+          <p> <i class="fas fa-envelope"></i>atminifg655@gmail.com</p>
+          <p> <i class="fas fa-map-marked-alt"></i>Republica Dominicana</p>
+          <div class="share">
+
+              <a href="https://wa.me/+18096135721" class="fab fa-whatsapp" aria-label="WhatsApp" target="_blank"></a>
+              <a href="https://github.com/aaron-developer25" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
+              <a href="mailto:atminifg655@gmail.com" class="fas fa-envelope" aria-label="Gmail" target="_blank"></a>
+              <a href="https://twitter.com/AaronHernadez25" class="fab fa-twitter" aria-label="Twitter" target="_blank"></a>
+              <a href="https://t.me/Aaron_Garcia" class="fab fa-telegram-plane" aria-label="Telegram" target="_blank"></a>
+          </div>
+      </div>
+  </div>
+
+  <h1 class="credit">Diseñado <i class="fa fa-heart pulse"></i> por <a href=""> Aaron Hernandez</a></h1>
+
+</section>
+<!-- footer section ends -->
+
+<!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
+
+<!-- jquery cdn -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
+
+<script src="../funciones/js/aviso.js"></script>
+
+
+</body>
+</html>
